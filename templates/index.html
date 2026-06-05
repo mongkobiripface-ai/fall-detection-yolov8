@@ -1,0 +1,293 @@
+<!-- templates/index.html -->
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>AI Surveillance Center</title>
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+  <aside class="sidebar">
+
+    <div>
+      <h2>🚨 AI CENTER</h2>
+      <p>Fall Detection Control</p>
+      <div class="ai-logo">🧠</div>
+    </div>
+
+    <button class="menu active" onclick="showPage('camera', this)">
+      📹 Camera giám sát
+    </button>
+
+    <button class="menu" onclick="showPage('model', this)">
+      🧠 YOLOv8 Pose
+    </button>
+
+    <button class="menu" onclick="showPage('alert', this)">
+      ⚠️ Cảnh báo
+    </button>
+
+    <button class="menu" onclick="showPage('stats', this)">
+      📊 Thống kê
+    </button>
+
+    <button class="menu" onclick="showPage('system', this)">
+      ⚙️ Hệ thống
+    </button>
+
+  </aside>
+
+  <main class="main">
+
+    <header class="topbar">
+
+      <div>
+        <h1>TRUNG TÂM GIÁM SÁT TÉ NGÃ BẰNG AI</h1>
+        <span>YOLOv8 · Flask · OpenCV · DroidCam</span>
+      </div>
+
+      <div class="live">
+        ● LIVE
+      </div>
+
+    </header>
+
+    <section id="camera" class="page active-page">
+
+      <div class="control-row">
+
+        <button onclick="setCameraMode()">
+          📷 Mở Camera DroidCam
+        </button>
+
+        <button onclick="setVideoMode('./dataset/normal_01.mp4')">
+          Normal 01
+        </button>
+
+        <button onclick="setVideoMode('./dataset/normal_02.mp4')">
+          Normal 02
+        </button>
+
+        <button onclick="setVideoMode('./dataset/sitting_01.mp4')">
+          Sitting 01
+        </button>
+
+        <button onclick="setVideoMode('./dataset/sitting_02.mp4')">
+          Sitting 02
+        </button>
+
+        <button onclick="setVideoMode('./dataset/fall_01.mp4')">
+          Fall 01
+        </button>
+
+        <button onclick="setVideoMode('./dataset/fall_02.mp4')">
+          Fall 02
+        </button>
+
+      </div>
+
+      <div class="content-grid">
+
+        <div class="camera-section">
+
+          <div class="panel-title">
+            <span>CAM-01 / DROIDCAM / DATASET VIDEO</span>
+            <span class="recording">REC</span>
+          </div>
+
+          <div class="camera-frame">
+
+            <img
+              id="videoStream"
+              src=""
+              class="camera"
+              alt="Bấm Camera DroidCam hoặc chọn video để bắt đầu"
+            >
+
+            <div class="placeholder" id="placeholder">
+              <h2>AI SURVEILLANCE READY</h2>
+              <p>Bấm “Mở Camera DroidCam” hoặc chọn video dataset để bắt đầu.</p>
+            </div>
+
+            <div class="scan-line"></div>
+
+          </div>
+
+        </div>
+
+        <div class="right-panel">
+
+          <div id="statusCard" class="alert-card">
+
+            <span>TRẠNG THÁI AI</span>
+
+            <h2 id="statusText">
+              WAITING
+            </h2>
+
+            <p>
+              Hệ thống đang chờ nguồn camera hoặc video.
+            </p>
+
+          </div>
+
+          <div class="stat-grid">
+            <div class="stat">
+  <h3>FPS</h3>
+  <p id="fpsText">0</p>
+</div>
+
+<div class="stat">
+  <h3>Last Alert</h3>
+  <p id="lastAlertText">None</p>
+</div>
+
+            <div class="stat">
+              <h3>Camera</h3>
+              <p id="cameraText">Not started</p>
+            </div>
+
+            <div class="stat">
+              <h3>Model</h3>
+              <p>YOLOv8 Pose</p>
+            </div>
+
+            <div class="stat">
+              <h3>Angle</h3>
+              <p id="angleText">0</p>
+            </div>
+
+            <div class="stat">
+              <h3>Ratio</h3>
+              <p id="ratioText">0</p>
+            </div>
+
+            <div class="stat wide">
+              <h3>Fall Count</h3>
+              <p id="countText">0</p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="model" class="page card">
+    
+      <h2>🧠 KIẾN TRÚC HỆ THỐNG AI</h2>
+    
+      <div class="architecture">
+    
+        <div class="step">
+          📷<br>
+          Camera
+        </div>
+    
+        <div class="arrow">➜</div>
+    
+        <div class="step">
+          🧠<br>
+          YOLOv8 Pose
+        </div>
+    
+        <div class="arrow">➜</div>
+    
+        <div class="step">
+          📐<br>
+          Analysis
+        </div>
+    
+        <div class="arrow">➜</div>
+    
+        <div class="step">
+          🚨<br>
+          Fall Detection
+        </div>
+    
+        <div class="arrow">➜</div>
+    
+        <div class="step">
+          💻<br>
+          Dashboard
+        </div>
+    
+      </div>
+    
+      <p style="margin-top:40px;">
+        Hệ thống sử dụng YOLOv8 Pose để nhận diện khung xương cơ thể người,
+        tính toán góc nghiêng cơ thể và tỷ lệ chiều cao/chiều rộng nhằm phát hiện
+        các trường hợp té ngã trong thời gian thực.
+      </p>
+    
+    </section>
+
+    <section id="alert" class="page card danger">
+
+      <h2>⚠️ CẢNH BÁO</h2>
+
+      <p>
+        Khi phát hiện té ngã, hệ thống hiển thị cảnh báo đỏ trực tiếp trên khung hình giám sát.
+      </p>
+
+      <div class="big-warning">
+        WARNING: FALL DETECTED
+      </div>
+
+    </section>
+
+    <section id="stats" class="page card">
+
+      <h2>📊 THỐNG KÊ</h2>
+
+      <p>
+        AI Accuracy: 83.3%
+      </p>
+
+      <p>
+        Dataset: 6 video
+      </p>
+
+      <p>
+        Bao gồm: Normal 01, Normal 02, Sitting 01, Sitting 02, Fall 01, Fall 02.
+      </p>
+
+    </section>
+
+    <section id="system" class="page card">
+
+      <h2>⚙️ HỆ THỐNG</h2>
+
+      <p>
+        Flask · OpenCV · YOLOv8 · Python · DroidCam
+      </p>
+
+      <p>
+        Chế độ hỗ trợ: camera iPhone qua DroidCam và video dataset tự thu thập.
+      </p>
+
+    </section>
+<footer class="footer">
+  AI FALL DETECTION SYSTEM © 2026
+  <br>
+  YOLOv8 Pose • Flask • OpenCV • Python
+</footer>
+  </main>
+
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
