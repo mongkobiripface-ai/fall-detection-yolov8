@@ -1,101 +1,114 @@
-# 🧠 Ứng Dụng AI Trong Phát Hiện Té Ngã Thời Gian Thực Trong Thành Phố Thông Minh
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3.10-blue)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-Pose-green)
-![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-red)
-![Flask](https://img.shields.io/badge/Flask-Web%20Application-black)
+# 🚨 HỆ THỐNG PHÁT HIỆN TÉ NGÃ THỜI GIAN THỰC BẰNG AI
 
----
+### 🧠 Ứng dụng YOLOv8 Pose trong giám sát an toàn cho Thành phố thông minh
 
-## 📌 Thông Tin Đề Tài
-
-**Tên đề tài:** Ứng dụng AI trong phát hiện té ngã thời gian thực trong thành phố thông minh
-
-👨‍🎓 **Sinh viên thực hiện:** Nguyễn Trung Hiếu
-
-🆔 **MSSV:** 1671020110
-
-🏫 **Lớp:** CNTT 16-01
-
-👨‍🏫 **Giảng viên hướng dẫn:** Nguyễn Văn Nhân
+![Python](https://img.shields.io/badge/Python-3.10+-blue?style=for-the-badge\&logo=python)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-Pose-green?style=for-the-badge)
+![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-red?style=for-the-badge\&logo=opencv)
+![Flask](https://img.shields.io/badge/Flask-Web%20Application-black?style=for-the-badge\&logo=flask)
 
 ---
 
-## 📖 Giới Thiệu
+### 👨‍🎓 Sinh viên thực hiện: Nguyễn Trung Hiếu
 
-Té ngã là một trong những nguyên nhân gây chấn thương nghiêm trọng đối với người cao tuổi, bệnh nhân hoặc người lao động trong môi trường làm việc. Trong nhiều trường hợp, việc phát hiện chậm có thể dẫn đến các hậu quả nguy hiểm.
+### 🆔 MSSV: 1671020110
 
-Đề tài xây dựng một hệ thống phát hiện té ngã tự động bằng trí tuệ nhân tạo (AI), sử dụng mô hình YOLOv8 Pose để nhận diện cơ thể người và phân tích tư thế theo thời gian thực thông qua camera giám sát.
+### 🏫 Lớp: CNTT 16-01
 
-Hệ thống có khả năng:
+### 👨‍🏫 Giảng viên hướng dẫn: Nguyễn Văn Nhân
 
-* Phát hiện con người trong khung hình
-* Trích xuất các điểm khớp cơ thể (Keypoints)
-* Phân tích góc nghiêng cơ thể
-* Xác định trạng thái té ngã
-* Hiển thị cảnh báo thời gian thực
-* Lưu trữ dữ liệu và nhật ký sự kiện
+### 📅 Năm học: 2025 - 2026
+
+</div>
 
 ---
 
-## 🎯 Mục Tiêu Đề Tài
+# 📖 Giới Thiệu Đề Tài
 
-* Xây dựng hệ thống giám sát tự động sử dụng AI
-* Phát hiện té ngã theo thời gian thực
-* Hỗ trợ cảnh báo nhanh khi xảy ra sự cố
-* Giảm phụ thuộc vào giám sát thủ công
-* Tăng tính an toàn trong môi trường thông minh
+Trong bối cảnh phát triển của các hệ thống Thành phố thông minh (Smart City), việc ứng dụng Trí tuệ nhân tạo (AI) vào giám sát và bảo vệ con người đang trở thành xu hướng quan trọng.
 
----
+Té ngã là một trong những nguyên nhân hàng đầu gây chấn thương nghiêm trọng đối với:
 
-## ⚙️ Công Nghệ Sử Dụng
+👴 Người cao tuổi
 
-| Công nghệ   | Vai trò                       |
-| ----------- | ----------------------------- |
-| Python      | Ngôn ngữ lập trình chính      |
-| YOLOv8 Pose | Nhận diện người và keypoints  |
-| OpenCV      | Xử lý ảnh và video            |
-| NumPy       | Tính toán dữ liệu             |
-| Flask       | Xây dựng giao diện Web        |
-| HTML/CSS/JS | Thiết kế giao diện người dùng |
+🏥 Bệnh nhân trong bệnh viện
+
+🏠 Người sống một mình
+
+🏭 Công nhân làm việc trong môi trường nguy hiểm
+
+Trong nhiều trường hợp, việc phát hiện chậm có thể dẫn đến những hậu quả nghiêm trọng.
+
+Đề tài xây dựng hệ thống phát hiện té ngã tự động sử dụng công nghệ AI kết hợp Thị giác máy tính (Computer Vision), giúp phát hiện và cảnh báo sự cố theo thời gian thực thông qua camera giám sát.
 
 ---
 
-## 🏗️ Kiến Trúc Hệ Thống
+# 🎯 Mục Tiêu Đề Tài
+
+✅ Nhận diện con người từ camera hoặc video
+
+✅ Phân tích tư thế cơ thể theo thời gian thực
+
+✅ Phát hiện hành vi té ngã
+
+✅ Hiển thị cảnh báo trực tiếp
+
+✅ Lưu trữ lịch sử sự kiện
+
+✅ Hỗ trợ xây dựng hệ thống giám sát thông minh
+
+---
+
+# ⚙️ Công Nghệ Sử Dụng
+
+| Công nghệ              | Vai trò                       |
+| ---------------------- | ----------------------------- |
+| 🐍 Python              | Ngôn ngữ lập trình chính      |
+| 👁️ YOLOv8 Pose        | Nhận diện người và keypoints  |
+| 📷 OpenCV              | Xử lý ảnh và video            |
+| 🌐 Flask               | Xây dựng giao diện Web        |
+| 🔢 NumPy               | Tính toán dữ liệu             |
+| 🎨 HTML/CSS/JavaScript | Thiết kế giao diện người dùng |
+
+---
+
+# 🏗️ Kiến Trúc Hệ Thống
 
 ```text
-Camera / Video
+📷 Camera / Video
         │
         ▼
-   OpenCV Capture
+🖼️ OpenCV Capture
         │
         ▼
-    YOLOv8 Pose
+🧠 YOLOv8 Pose
         │
         ▼
- Trích xuất Keypoints
+📍 Trích xuất Keypoints
         │
         ▼
- Phân tích tư thế
+📐 Phân tích tư thế
         │
         ▼
- Phát hiện té ngã
+🚨 Phát hiện té ngã
         │
  ┌──────┴──────┐
  ▼             ▼
-Cảnh báo     Lưu Log
+🔔 Cảnh báo   📝 Ghi Log
         │
         ▼
- Flask Web Interface
+🌐 Flask Web Interface
 ```
 
 ---
 
-## 🔍 Nguyên Lý Hoạt Động
+# 🔍 Nguyên Lý Hoạt Động
 
-### Bước 1: Thu nhận dữ liệu
+## Bước 1: Thu nhận dữ liệu
 
-Hệ thống nhận dữ liệu từ:
+Hệ thống nhận dữ liệu đầu vào từ:
 
 * Webcam
 * Camera IP
@@ -103,17 +116,19 @@ Hệ thống nhận dữ liệu từ:
 
 ---
 
-### Bước 2: Nhận diện con người
+## Bước 2: Nhận diện con người
 
 Mô hình YOLOv8 Pose được sử dụng để:
 
-* Phát hiện người
-* Vẽ Bounding Box
-* Trích xuất Keypoints
+✅ Phát hiện người
+
+✅ Vẽ Bounding Box
+
+✅ Trích xuất các điểm khớp cơ thể (Keypoints)
 
 ---
 
-### Bước 3: Phân tích tư thế
+## Bước 3: Phân tích tư thế
 
 Hệ thống sử dụng các điểm:
 
@@ -122,51 +137,57 @@ Hệ thống sử dụng các điểm:
 * Hông trái
 * Hông phải
 
-để xác định trục cơ thể.
+để xác định hướng cơ thể và xây dựng vector biểu diễn tư thế.
 
 ---
 
-### Bước 4: Tính góc nghiêng
+## Bước 4: Tính toán góc nghiêng
 
 Từ vị trí vai và hông:
 
-* Tính vector cơ thể
-* Tính góc nghiêng
-* Xác định trạng thái đứng, ngồi hoặc nằm
+📐 Tính vector cơ thể
+
+📐 Tính góc nghiêng
+
+📐 So sánh với ngưỡng xác định
 
 ---
 
-### Bước 5: Phát hiện té ngã
+## Bước 5: Phát hiện té ngã
 
-Nếu:
+Hệ thống kết hợp:
 
-✅ Góc nghiêng lớn
+✅ Góc nghiêng cơ thể
 
-và
+✅ Tỉ lệ chiều rộng / chiều cao của Bounding Box
 
-✅ Bounding Box có chiều rộng lớn hơn chiều cao
+Nếu cơ thể ở trạng thái gần nằm ngang:
 
-⇒ Hệ thống xác định trạng thái té ngã.
+🚨 Xác định té ngã
+
+🚨 Kích hoạt cảnh báo
 
 ---
 
-### Bước 6: Cảnh báo
+## Bước 6: Cảnh báo và lưu dữ liệu
 
 Khi phát hiện té ngã:
 
-🚨 Hiển thị thông báo:
+🔴 Hiển thị trạng thái:
 
 ```text
 FALL DETECTED
 ```
 
-🚨 Đổi màu khung nhận diện
+🔊 Phát cảnh báo
 
-🚨 Ghi log sự kiện
+📝 Ghi log sự kiện
+
+📊 Tăng bộ đếm số lần phát hiện
 
 ---
 
-## 📂 Cấu Trúc Thư Mục
+# 📂 Cấu Trúc Dự Án
 
 ```text
 fall-detection-yolov8
@@ -177,16 +198,16 @@ fall-detection-yolov8
 ├── test_yolo.py
 ├── fall_log.txt
 │
-├── dataset
+├── dataset/
 │   ├── fall_01.mp4
 │   ├── fall_02.mp4
 │   ├── normal_01.mp4
-│   └── normal_02.mp4
+│   ├── normal_02.mp4
 │
-├── templates
+├── templates/
 │   └── index.html
 │
-├── static
+├── static/
 │   ├── style.css
 │   └── script.js
 │
@@ -196,7 +217,7 @@ fall-detection-yolov8
 
 ---
 
-## 🚀 Cài Đặt
+# 🚀 Cài Đặt
 
 ### Clone dự án
 
@@ -204,30 +225,24 @@ fall-detection-yolov8
 git clone https://github.com/mongkobiripface-ai/fall-detection-yolov8.git
 ```
 
-### Cài thư viện
+### Cài đặt thư viện
 
 ```bash
-pip install flask
 pip install ultralytics
 pip install opencv-python
+pip install flask
 pip install numpy
-```
-
-Hoặc:
-
-```bash
-pip install -r requirements.txt
 ```
 
 ---
 
-## ▶️ Chạy Chương Trình
+# ▶️ Chạy Chương Trình
 
 ```bash
 python app.py
 ```
 
-Sau đó mở trình duyệt:
+Mở trình duyệt:
 
 ```text
 http://127.0.0.1:5000
@@ -235,46 +250,57 @@ http://127.0.0.1:5000
 
 ---
 
-## 📊 Chức Năng Chính
+# ✨ Chức Năng Chính
 
-✅ Nhận diện người thời gian thực
+✅ Nhận diện người theo thời gian thực
 
 ✅ Phân tích tư thế cơ thể
 
 ✅ Phát hiện té ngã
 
-✅ Cảnh báo tức thời
-
-✅ Giao diện Web Flask
+✅ Cảnh báo trực tiếp
 
 ✅ Lưu lịch sử phát hiện
 
-✅ Theo dõi số lần té ngã
+✅ Giao diện Web Flask
+
+✅ Hỗ trợ video và camera
 
 ---
 
-## 📈 Kết Quả Đạt Được
+# 📈 Kết Quả Đạt Được
 
-* Hoạt động theo thời gian thực
-* Tốc độ xử lý nhanh
-* Độ chính xác tương đối cao
-* Giao diện trực quan
-* Dễ triển khai trên máy tính thông thường
+🎯 Hệ thống hoạt động theo thời gian thực
 
----
+🎯 Tốc độ xử lý nhanh
 
-## 🔮 Hướng Phát Triển
+🎯 Độ chính xác tương đối cao
 
-* Tăng độ chính xác bằng dữ liệu thực tế
-* Hỗ trợ nhiều người trong khung hình
-* Kết nối IoT gửi cảnh báo điện thoại
-* Triển khai trên Cloud
-* Xây dựng ứng dụng Mobile
-* Tích hợp hệ thống giám sát thông minh
+🎯 Giao diện trực quan và dễ sử dụng
+
+🎯 Có khả năng mở rộng trong tương lai
 
 ---
 
-## 📚 Tài Liệu Tham Khảo
+# 🔮 Hướng Phát Triển
+
+🚀 Nâng cao độ chính xác bằng dữ liệu thực tế
+
+🚀 Giảm nhầm lẫn giữa nằm nghỉ và té ngã
+
+🚀 Hỗ trợ nhiều người trong khung hình
+
+🚀 Kết nối IoT gửi cảnh báo qua điện thoại
+
+🚀 Phát triển ứng dụng Mobile
+
+🚀 Triển khai trên nền tảng Cloud
+
+🚀 Tích hợp với hệ thống Thành phố thông minh
+
+---
+
+# 📚 Tài Liệu Tham Khảo
 
 * YOLOv8 Documentation
 * OpenCV Documentation
@@ -285,10 +311,12 @@ http://127.0.0.1:5000
 
 ---
 
-## © Bản Quyền
+<div align="center">
 
-Đồ án môn học - Công nghệ Thông tin
+### ❤️ Được phát triển bởi Nguyễn Trung Hiếu
 
-Nguyễn Trung Hiếu - CNTT 16-01
+### 🎓 Đồ án Công nghệ Thông tin
 
-2025 - 2026
+### 🏫 CNTT 16-01
+
+</div>
